@@ -1,0 +1,194 @@
+
+.chatbot-container {
+  @apply max-w-xl mx-auto mt-10 p-4 border rounded-lg shadow-md bg-white;
+}
+
+.chatbot-messages {
+  @apply h-96 overflow-y-auto mb-4 space-y-2;
+}
+
+.message {
+  @apply px-4 py-2 rounded-md w-fit max-w-xs break-words;
+}
+
+.message.bot {
+  @apply bg-gray-200 text-black self-start;
+}
+
+.message.user {
+  @apply bg-blue-500 text-white self-end ml-auto;
+}
+
+.chatbot-form {
+  @apply flex gap-2;
+}
+
+.chatbot-input {
+  @apply flex-1 px-3 py-2 border rounded-md;
+}
+
+.chatbot-button {
+  @apply px-4 py-2 bg-blue-600 text-white rounded-md hover:bg-blue-700;
+}
+
+
+
+body {
+  margin: 0;
+  padding: 0;
+  background: radial-gradient(ellipse at 50% 0%, #181f2a 70%, #0a0e13 100%);
+  min-height: 100vh;
+  color: #fff;
+  font-family: 'Inter', Arial, sans-serif;
+  overflow-x: hidden;
+}
+
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  min-height: 100vh;
+  padding: 0 7vw;
+  position: relative;
+  z-index: 1;
+}
+
+.hero-content {
+  margin-top: 8vw;
+}
+
+.hero-title {
+  font-size: 3rem;
+  font-weight: 700;
+  line-height: 1.1;
+  margin-bottom: 0.5rem;
+}
+
+.hero-title .ai {
+  color: #2fe6c8;
+}
+
+.hero-subtitle {
+  font-size: 2.2rem;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+}
+
+.hero-desc {
+  color: #2fe6c8;
+  font-size: 1.1rem;
+  margin-bottom: 2rem;
+}
+
+.get-started-btn {
+  background: linear-gradient(90deg, #2fe6c8 0%, #16b1e6 100%);
+  color: #000;
+  font-weight: 600;
+  font-size: 1.1rem;
+  padding: 0.9rem 2.4rem;
+  border: none;
+  border-radius: 2rem;
+  box-shadow: 0 0 20px 0 #2fe6c888;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.2s, box-shadow 0.3s;
+  margin-top: 1.5rem;
+}
+
+.get-started-btn:hover {
+  background: linear-gradient(90deg, #16b1e6 0%, #2fe6c8 100%);
+  color: #fff;
+  transform: scale(1.07);
+  box-shadow: 0 0 40px 0 #2fe6c8cc;
+}
+
+.spline-container {
+  width: 60vw;
+  min-width: 350px;
+  height: 110vh;
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-end;
+  position: relative;
+  overflow-y: visible;
+  z-index: 2;
+  margin-left: 20vw;
+}
+
+/* Hide the Spline badge initially, only show when scrolling */
+.spline-badge-hide {
+  position: absolute !important;
+  left: 50% !important;
+  bottom: -2000px !important;
+  transform: translateX(-50%);
+  transition: bottom 0.4s;
+  z-index: 10;
+}
+
+.spline-badge-show {
+  bottom: 40px !important;
+}
+
+/* Hide the Spline 'Built with Spline' badge */
+div[spline-badge], .spline-viewer__badge, .spline-viewer-badge {
+  display: none !important;
+}
+
+/* Animated background circles */
+.animated-bg {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  pointer-events: none;
+  z-index: 0;
+  overflow: hidden;
+}
+.animated-circle {
+  position: absolute;
+  border-radius: 50%;
+  opacity: 0.15;
+  animation: float 12s ease-in-out infinite;
+}
+.animated-circle.c1 {
+  width: 400px; height: 400px; background: #2fe6c8; left: 5vw; top: 10vh; animation-delay: 0s;
+}
+.animated-circle.c2 {
+  width: 250px; height: 250px; background: #16b1e6; right: 10vw; top: 20vh; animation-delay: 3s;
+}
+.animated-circle.c3 {
+  width: 300px; height: 300px; background: #fff; left: 50vw; bottom: 5vh; opacity: 0.07; animation-delay: 6s;
+}
+@keyframes float {
+  0% { transform: translateY(0) scale(1); }
+  50% { transform: translateY(-40px) scale(1.07); }
+  100% { transform: translateY(0) scale(1); }
+}
+
+
+body {
+  margin: 0;
+  padding: 0;
+  background: radial-gradient(ellipse at 50% 0%, #181f2a 70%, #0a0e13 100%);
+  min-height: 150vh;
+  color: #fff;
+  font-family: 'Inter', Arial, sans-serif;
+  overflow-x: hidden;
+  overflow-y: scroll;
+}
+
+
+@media (max-width: 900px) {
+  .hero {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 5vw 4vw;
+  }
+  .spline-container {
+    width: 100vw;
+    min-width: unset;
+    height: 55vh;
+    margin-top: 2rem;
+    justify-content: center;
+  }
+}
